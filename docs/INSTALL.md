@@ -46,13 +46,14 @@ Format the card as FAT32. Put your converted games on it. Any folder works; the 
 
 - A game is **one `.cps1` file**. Make them with the converter: [CONVERT.md](CONVERT.md). A MAME zip does **not** work directly.
 - `cps1.ini` is optional. The menu entry *Save settings* creates it: it remembers your settings and the last game.
-- Copy the files **one after the other** onto a freshly formatted card. The faster loader (when it is available) wants every `.cps1` file in one piece on the card; copying one by one does that.
+- Copy the files **one after the other** onto a freshly formatted card, the biggest first. The fast loader (about 2.5 s for 5.6 MB) needs every `.cps1` file in one piece (contiguous) on the card; copying one by one onto a fresh card does that. To check a card: `python3 tools/check_contiguous.py` in the core repository (it is not part of this repository). A file in pieces still loads, only slower.
+- `cps1.ini` has the game line `drive0=/sd/game.cps1`. An old `image1=` line is the old slow route (65 to 70 s at power-up, and the menu is blocked meanwhile): delete it. *Save settings* writes `drive0=` for you.
 
 ## 5. First start
 
 1. Power on. You see **colour bars**: that is normal, no game starts by itself.
 2. Press **Select and Start together** on the pad (keyboard: **F12**; or the USER button on the board). The menu opens.
-3. **Game (.cps1)** → pick a file. The core loads the game. **This takes time**: about a minute for a big game (see [FAQ](FAQ.md#why-does-loading-take-so-long)). The screen shows the game's self-test first, then the game.
+3. **Game (.cps1)** → pick a file. The core loads the game. A game of 5.6 MB loads in about 2.5 seconds, and the picture is there after 4 to 5 seconds (see [FAQ](FAQ.md#why-does-loading-take-so-long)). The screen shows the game's self-test first, then the game.
 4. Pick another file at any time from the menu: the core restarts with the new game, no need to power off.
 
 To start the last game by itself next time: [MENU.md](MENU.md), *Setup → Autoload*, then *Save settings*.

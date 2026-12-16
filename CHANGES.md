@@ -1,5 +1,12 @@
 # Changes
 
+## Core beta6 (direct-mode loader), status confirmed on my board
+
+- **Fast loading**: a 5.6 MB game loads in about 2.5 s (picture after 4 to 5 s), Final Fight about 1 to 2 s. The `.cps1` file must lie contiguous on the SD card (`tools/check_contiguous.py` in the core repository checks it). `cps1.ini` uses `drive0=/sd/game.cps1`; the old `image1=` line was the slow route (65 to 70 s) and should be removed; Save settings writes `drive0=`.
+- Confirmed on the board: menu with Save settings and Reset in the root, keyboard in the menu, pad, Final Fight / Mercs / Strider, the mixer (Main, FM, OKI), Scanlines CRT visible, Aspect 4:3 selectable with a normal picture.
+- Not confirmed: second player, turbo, scanlines saved by Save settings, Autoload.
+- First real photos of the menu (`images/menu-main.jpg`, `menu-screen.jpg`, `menu-setup.jpg`).
+
 ## This repository (first version)
 
 What is in it:

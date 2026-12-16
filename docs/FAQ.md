@@ -24,9 +24,11 @@ The list uses the names and file contents of **MAME 0.282**. Older zips often wo
 MAME stores the files that two versions share only once, in the parent zip. `sf2ce.zip` has only the differences with `sf2.zip`. Put both in the same folder or drop both together.
 
 ## Why does loading take so long?
-Today the game goes from the SD card through the RP2350 microcontroller into the FPGA in small pieces: about 80 KB per second. **A 4.5 MB game takes about a minute; Final Fight (3.5 MB) about 45 seconds.** The screen stays black or on colour bars meanwhile. That is slow and I know it.
+It should not, any more. Since beta6 the FPGA reads the SD card itself ("direct mode"): **a game of 5.6 MB loads in about 2.5 seconds, the picture is there after 4 to 5 seconds, Final Fight takes about 1 to 2 seconds.** Confirmed on my board.
 
-A faster way (the FPGA reading the SD card itself, one to three seconds in simulation) is built, but I have **not tested it on a board yet**. When it works it will need no changes on your side, except that the `.cps1` files should lie in one piece on the card (copy them one by one onto a freshly formatted card).
+The condition: the `.cps1` file must lie **in one piece (contiguous)** on the SD card. Copy the big files first, one after the other, onto a freshly formatted card. The script `tools/check_contiguous.py` in the core repository tells you whether a file is contiguous. A file in pieces still loads, but slower.
+
+If loading takes a minute or more (65 to 70 seconds were measured), the old slow route is used (80 KB per second through the RP2350 microcontroller, and the menu is blocked meanwhile). The usual cause is an old `image1=/sd/game.cps1` line in `cps1.ini`: delete it, or pick the game with **Game (.cps1)** and press **Save settings**, which writes `drive0=/sd/game.cps1`. See [TROUBLESHOOTING.md](TROUBLESHOOTING.md).
 
 ## Do I need a coin?
 No. **Free play is on by default.** You can switch it off in the menu (Setup → Game options) and use Select as the coin button.

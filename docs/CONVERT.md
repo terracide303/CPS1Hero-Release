@@ -31,6 +31,8 @@ You can use the web page or the command line. They make exactly the same files.
    - **Files missing / Other MAME version / Damaged file**: the line says which file and what to do.
 4. Press **Download all as zip**, unpack it, and copy the `.cps1` files to your SD card (for example into a folder `/games`). Or, in Chrome and Edge, press **Save into a folder...** and pick the SD card directly.
 
+   **Tip for fast loading:** the core loads a game in about 2.5 s (5.6 MB) when the `.cps1` file lies in one piece (contiguous) on the SD card. Copy the biggest files first, one after the other, onto a freshly formatted card. `tools/check_contiguous.py` in the core repository checks a card.
+
 > **[SCREENSHOT PLACEHOLDER 3 — the downloaded `.cps1` files in a folder on the SD card: `images/convert_3_sdcard.png`. Not taken yet.]**
 
 The file names are the game's title and your zip's name, for example `Final Fight (World, set 1) [ffight].cps1`. There is a switch on the page for plain names (`ffight.cps1`).

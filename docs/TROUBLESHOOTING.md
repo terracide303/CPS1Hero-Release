@@ -14,7 +14,7 @@ The core sends **768x448 inside a 864x524 frame at about 59.6 Hz** (a line frequ
 
 ## Colour bars, nothing else
 
-That is normal at power-up: **no game starts by itself.** Open the menu (Select + Start, or F12, or the USER button) and choose *Game (.cps1)*. Or turn on *Setup → Autoload* and *Save settings*.
+That is normal at power-up: **no game starts by itself.** Open the menu (Select + Start, or F12, or the USER button) and choose *Game (.cps1)*. Or turn on *Setup → Autoload* and *Save settings* (Autoload itself is not confirmed on a board yet).
 
 ## The menu does not open
 
@@ -23,7 +23,12 @@ That is normal at power-up: **no game starts by itself.** Open the menu (Select 
 
 ## I picked a game and nothing happens for a long time
 
-Loading is slow today: **about a minute** for a 4.5 MB game, about 45 seconds for Final Fight ([FAQ](FAQ.md#why-does-loading-take-so-long)). Wait a full minute and a half before you suspect something. During the load the screen stays black or on colour bars; then the game's self-test appears, then the game.
+A game should load in a few seconds (about 2.5 s for 5.6 MB; the picture after 4 to 5 s). If it takes a minute or more:
+
+- **`cps1.ini` has an old `image1=/sd/game.cps1` line.** That is the old slow route (65 to 70 s at power-up, and the menu is blocked until it is done). Delete the line, or pick the game with **Game (.cps1)** and press **Save settings**: that writes `drive0=/sd/game.cps1`.
+- **The `.cps1` file is not contiguous** on the card (it was copied in pieces, or the card is full of old files). It still loads, but slower. Copy the big files first onto a freshly formatted card; `tools/check_contiguous.py` in the core repository checks it ([FAQ](FAQ.md#why-does-loading-take-so-long)).
+
+During the load the screen stays black or on colour bars; then the game's self-test appears, then the game.
 
 ## My game is not in the file list
 
