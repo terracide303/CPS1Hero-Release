@@ -1,0 +1,15 @@
+# Never commit game data. A .cps1 file contains the game; a MAME zip contains the game.
+*.cps1
+*.zip
+*.rar
+*.7z
+*.rom
+*.bin
+*.bit
+*.mra
+__pycache__/
+*.pyc
+.DS_Store
+._*
+/out/
+/cps1-games/

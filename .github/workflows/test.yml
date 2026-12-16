@@ -1,0 +1,25 @@
+name: tests
+on:
+  push:
+  pull_request:
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python: ['3.8', '3.12']
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python }}
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - name: Unit tests (synthetic data only, no game files)
+        run: python -m unittest discover -s tests -v
+      - name: The browser converter core and the command-line tool agree
+        run: python -m unittest tests.test_convert.Synthetic.test_node_matches_expected -v
+      - name: No game data in the repository
+        run: |
+          if git ls-files | grep -Ei '\.(cps1|zip|rar|7z|rom|bit|mra)$'; then echo "game or binary files are tracked"; exit 1; fi
