@@ -52,7 +52,7 @@ Not yet: they are shown sideways.
 Power: [TROUBLESHOOTING.md](TROUBLESHOOTING.md#black-picture-or-flicker).
 
 ## Where does the code come from, and can I get the source?
-The game logic is Jotego's (GPL-3.0). The bitstream and the FPGA source are not published yet. The core is GPL-3.0, so the source has to come with the bitstream. The converter, its tests and the docs are in this repository.
+The game logic is Jotego's (GPL-3.0). The core is GPL-3.0 too, so the source belongs with the bitstream. The bitstream (beta6) is on the Releases page. **The FPGA source is not published yet**: I will publish it as soon as it is cleaned up, in about a week. Until then I give the source for the binary to anyone who asks: open an issue in this repository. (This is my written offer, valid for at least three years from the release date, 16 December 2026.) The converter, its tests and the docs are in this repository.
 
 ## Can I help or report something?
 Yes. Tell me the **set name** (for example `sf2ce`), what you did and what you saw. A photo of the screen helps.

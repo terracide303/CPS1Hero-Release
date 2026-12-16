@@ -2,7 +2,7 @@
 
 You need two things on the board: the **core** (the FPGA bitstream, written once) and your **games** on the SD card.
 
-> **The bitstream is not published yet.** This page is ready for when it is. Until then you can already convert your games ([CONVERT.md](CONVERT.md)).
+> **Download:** `CPS1Hero_beta6.bit` is on the [Releases page](https://github.com/terracide303/CPS1Hero-Release/releases/tag/v0.1.0-beta6). Check it with `shasum -a 256 CPS1Hero_beta6.bit`; it must be `9f7c3fb974b9abd0aa14064c3aab30921d8ab2f1e6b958249a3fffd31b545a0b`. The FPGA source follows in about a week (see the [FAQ](FAQ.md)).
 
 ## 1. What you need
 
@@ -16,14 +16,14 @@ You need two things on the board: the **core** (the FPGA bitstream, written once
 
 The RP2350 runs [FPGA-Companion](https://github.com/MiSTle-Dev/FPGA-Companion) (it reads the gamepads and shows the menu). If your board already runs a MiSTle core, it already has it. If not: unplug the carrier, hold **SW1** and plug it in at **J2**; a drive called `RP2350` appears; copy the `.uf2` file onto it. The drive disappears by itself.
 
-*Which exact firmware file to use for CPS1Hero is still to be written here, together with the bitstream.*
+CPS1Hero needs a standard FPGA-Companion for the RP2350 from July 2025 or later: the fast loader uses the drive and direct-load command that was added to it then (FPGA-Companion `sdc.c`, commands 4 and 6). Builds from the MiSTle-Dev/FPGA-Companion repository since then have it, and so does the RP2350 firmware that comes with PCEHero (I checked this in the source, I did not test CPS1Hero with every build). I tested the beta with the firmware that was already on my board; I did not write down its exact build. If a game takes about a minute to load instead of a few seconds, this is the first thing to check.
 
 ## 3. The core (once)
 
 Connect the Icepi to your computer with USB-C (next to the HDMI socket) and run:
 
 ```
-openFPGALoader -b icepi-zero --write-flash <the bitstream file>.bit
+openFPGALoader -b icepi-zero --write-flash CPS1Hero_beta6.bit
 ```
 
 This writes the core to the board's flash, so it is still there after you unplug. (Loading it to RAM only, without `--write-flash`, is gone when the power goes.)

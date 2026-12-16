@@ -1,5 +1,9 @@
 # Changes
 
+## Release v0.1.0-beta6 (16 December 2026)
+
+First download of the core: `CPS1Hero_beta6.bit` on the [Releases page](https://github.com/terracide303/CPS1Hero-Release/releases/tag/v0.1.0-beta6) (SHA-256 `9f7c3fb974b9abd0aa14064c3aab30921d8ab2f1e6b958249a3fffd31b545a0b`). The FPGA source follows in about a week; until then it is available on request (open an issue).
+
 ## Core beta6 (direct-mode loader), status confirmed on my board
 
 - **Fast loading**: a 5.6 MB game loads in about 2.5 s (picture after 4 to 5 s), Final Fight about 1 to 2 s. The `.cps1` file must lie contiguous on the SD card (`tools/check_contiguous.py` in the core repository checks it). `cps1.ini` uses `drive0=/sd/game.cps1`; the old `image1=` line was the slow route (65 to 70 s) and should be removed; Save settings writes `drive0=`.

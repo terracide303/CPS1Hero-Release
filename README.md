@@ -11,7 +11,7 @@ Capcom **CP System 1 (CPS1)** arcade games for the **Icepi Zero 45F**: Final Fig
 The game logic is **[Jotego's jtcps1](https://github.com/jotego/jtcores)** core (GPL-3.0), moved to the Lattice ECP5 and the open-source toolchain (yosys + nextpnr). The rest — HDMI, SD card, menu, scanlines — comes from the same MiSTle family as [PCEHero](https://github.com/terracide303/PCEHero-Release), my PC Engine core for the same board.
 
 **This is a beta.** It works on my board; I would like to know how it does on yours. What I have seen and what I have not is listed honestly in [Status](#status) below.
-**The bitstream is not published yet** (it follows), and so is the FPGA source. The converter for your game files is ready: see [Convert your games](#convert-your-games).
+**The core is out:** download `CPS1Hero_beta6.bit` from the [Releases page](https://github.com/terracide303/CPS1Hero-Release/releases/tag/v0.1.0-beta6). **The FPGA source code is not in this repository yet.** It is GPL-3.0 and I will publish it as soon as I have cleaned it up, in about a week. Until then the source for the binary is available on request: open an issue here and I will send it. The converter for your game files is ready too: see [Convert your games](#convert-your-games).
 
 ## Convert your games
 
@@ -43,7 +43,7 @@ Both read the same game list, say per file what happened (OK / not supported / w
 | `cps1convert.py` | The converter for the command line (one file, Python 3.8+) |
 | `docs/convert/` | The converter as a web page: runs in your browser, nothing is uploaded |
 | `data/games.json` | The game list both converters use: which file of a MAME zip goes where. No game data in it |
-| *(bitstream)* | **Follows.** No `.bit` file in this repository yet |
+| `CPS1Hero_beta6.bit` | The core (FPGA bitstream). It is on the [Releases page](https://github.com/terracide303/CPS1Hero-Release/releases/tag/v0.1.0-beta6), not in the repository. SHA-256 `9f7c3fb974b9abd0aa14064c3aab30921d8ab2f1e6b958249a3fffd31b545a0b` |
 
 ## Install
 
