@@ -95,7 +95,7 @@ Not supported:
 
 ## About MiSTle
 
-CPS1Hero is not an official MiSTle core, but it runs on the same hardware with the same firmware on the on-board microcontroller. [MiSTle-Dev](https://github.com/MiSTle-Dev) is the FPGA Retro Computing Framework. It pairs an FPGA core with a small microcontroller (here the RP2350 running [FPGA-Companion](https://github.com/MiSTle-Dev/FPGA-Companion)) that handles the SD card, the USB gamepads and the on-screen menu. The carrier board is the [Icepi Zero carrier](https://github.com/MiSTle-Dev/Boards/tree/main/icepi_carrier) and the FPGA board is the [Icepi Zero](https://github.com/cheyao/icepi-zero).
+CPS1Hero runs on the same hardware as the MiSTle cores, with the same firmware on the on-board microcontroller. [MiSTle-Dev](https://github.com/MiSTle-Dev) is the FPGA Retro Computing Framework. It pairs an FPGA core with a small microcontroller (here the RP2350 running [FPGA-Companion](https://github.com/MiSTle-Dev/FPGA-Companion)) that handles the SD card, the USB gamepads and the on-screen menu. The carrier board is the [Icepi Zero carrier](https://github.com/MiSTle-Dev/Boards/tree/main/icepi_carrier) and the FPGA board is the [Icepi Zero](https://github.com/cheyao/icepi-zero).
 
 ## Thanks
 
