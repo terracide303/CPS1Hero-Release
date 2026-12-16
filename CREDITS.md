@@ -37,4 +37,4 @@ This repository is **GPL-3.0** ([LICENSE](LICENSE)). The licence texts are in th
 
 CPS1 and the game titles belong to Capcom. This project has nothing to do with Capcom and contains none of their game data.
 
-The source of the core (FPGA code, build scripts, developer notes, its own CREDITS and NOTICE with the full licence table) is in [terracide303/CPS1Hero](https://github.com/terracide303/CPS1Hero) (private until reviewed).
+The source of the core (FPGA code, build scripts, developer notes, its own CREDITS and NOTICE with the full licence table) is in [terracide303/CPS1Hero](https://github.com/terracide303/CPS1Hero) (public, GPL-3.0).

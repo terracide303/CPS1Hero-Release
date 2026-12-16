@@ -21,7 +21,7 @@ Capcom **CP System 1 (CPS1)** arcade games for the **Icepi Zero 45F**: Final Fig
 The game logic is **[Jotego's jtcps1](https://github.com/jotego/jtcores)** core (GPL-3.0), moved to the Lattice ECP5 and the open-source toolchain (yosys + nextpnr). The rest — HDMI, SD card, menu, scanlines — comes from the same MiSTle family as [PCEHero](https://github.com/terracide303/PCEHero-Release), my PC Engine core for the same board.
 
 **This is a beta.** It works on my board; I would like to know how it does on yours. What I have seen and what I have not is listed honestly in [Status](#status) below.
-**The core is out:** download `CPS1Hero_beta6.bit` from the [Releases page](https://github.com/terracide303/CPS1Hero-Release/releases/tag/v0.1.0-beta6). **The FPGA source code is in its own repository: [terracide303/CPS1Hero](https://github.com/terracide303/CPS1Hero).** It is GPL-3.0. That repository is still private for now; it becomes public after I have reviewed it. Until then the source for the binary is available on request: open an issue here and I will send it. The converter for your game files is ready too: see [Convert your games](#convert-your-games).
+**The core is out:** download `CPS1Hero_beta6.bit` from the [Releases page](https://github.com/terracide303/CPS1Hero-Release/releases/tag/v0.1.0-beta6). **The FPGA source code is public, in its own repository: [terracide303/CPS1Hero](https://github.com/terracide303/CPS1Hero).** It is GPL-3.0. The converter for your game files is ready too: see [Convert your games](#convert-your-games).
 
 ## Convert your games
 
