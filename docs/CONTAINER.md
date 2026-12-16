@@ -1,6 +1,6 @@
 # The .cps1 file format
 
-A `.cps1` file is what a MiSTer downloads for a jtcps1 `.mra` (`<rom index="0">`), plus a 64-byte trailer that this port adds. It contains the game: it is made from your own zip, and you keep it for yourself.
+A `.cps1` file is what a MiSTer downloads for a jtcps1 `.mra` (`<rom index="0">`), plus a 64-byte trailer that this port adds. It contains the game. It is made from your own zip, and you keep it for yourself.
 
 ```
 offset 0            64-byte jtcps1 header (from the .mra, unchanged)
@@ -15,7 +15,7 @@ The header bytes 6..39 hold the game's CPS-B register layout / id; 39[7] = Pang!
 
 ## Trailer (version 1)
 
-The board's loader knows the size of the selected file; the last 64 bytes are not sent to the core, they are kept for the DIP logic. If bytes 0..8 are `CPS1META` + version 1, the menu options use them. A file without a trailer loses its last 64 bytes (graphics padding) and gets the Final Fight defaults.
+The board's loader knows the size of the selected file. The last 64 bytes are not sent to the core but kept for the DIP logic. If bytes 0..8 are `CPS1META` followed by version 1, the menu options use them. A file without a trailer loses its last 64 bytes (graphics padding) and gets the Final Fight defaults.
 
 | offset | meaning |
 |---|---|
@@ -38,4 +38,4 @@ Final Fight, trailer bytes 10..23: `ff f4 9f 02 03 00 c8 d0 a2 07 05 02 00 dc`.
 
 ## Where the layout rules come from
 
-`data/games.json` holds, per game, the steps that the `.mra` file describes: a literal block (the header, `FF` padding), a piece of a file (`offset`, `length`, `repeat`) or several files interleaved to 16 or 64 bits with a map like `00002100`. Files are looked up by CRC32 in the zips. After building, the converter checks that the Z80, OKI and graphics offsets of the header fall exactly on the end of a step; if not, a file has the wrong size and no `.cps1` is written.
+`data/games.json` holds, per game, the steps that the `.mra` file describes. A step is a literal block (the header, `FF` padding), a piece of a file (`offset`, `length`, `repeat`), or several files interleaved to 16 or 64 bits with a map like `00002100`. Files are looked up by CRC32 in the zips. After building, the converter checks that the Z80, OKI and graphics offsets of the header fall exactly on the end of a step. If they don't, a file has the wrong size and no `.cps1` is written.

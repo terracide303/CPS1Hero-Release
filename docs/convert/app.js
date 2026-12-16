@@ -9,8 +9,8 @@
   var UI = {
     en: {
       title: 'CPS1 converter',
-      lead: 'Turns your own MAME CPS1 zip files into .cps1 game files for the CPS1 core on the Icepi Zero 45F. Drop the zips (or a whole folder) below, then copy the results to the SD card.',
-      privacy: 'Private: everything happens in your browser, on your computer. Your files are not uploaded and no game data leaves this page.',
+      lead: 'This turns your own MAME CPS1 zip files into .cps1 files for the CPS1 core on the Icepi Zero 45F. Drop the zips or a whole folder below, then copy the results to the SD card.',
+      privacy: 'Everything happens in your browser, on your computer. Your files are not uploaded.',
       drop1: 'Drop your MAME zip files or a whole folder here',
       drop2: 'One zip per game, as MAME has them (for example ffight.zip). Clone sets (like sf2ce) need their parent zip (sf2) in the same drop.',
       pickFiles: 'Choose zip files...', pickFolder: 'Choose a folder...',
@@ -20,16 +20,16 @@
       reading: 'Reading {n} files...', working: 'Converting {i} of {n}: {name}',
       summary: '{ok} of {n} zips converted.', summaryNone: 'No game could be converted.', summaryBad: '{bad} could not be converted (see below).',
       ignoredNote: '{k} other files were ignored (not zip files).',
-      dlNote: 'Put the .cps1 files on the SD card, for example in a folder /games. They contain the games: keep them for yourself.',
+      dlNote: 'Put the .cps1 files on the SD card, for example in a folder /games. They contain the games, so keep them for yourself.',
       zipParts: 'The result is split into {k} zip files (each one stays under 3.5 GB).',
       saved: 'Saved {n} files.', saveFail: 'Could not save: {e}',
-      foot: 'This converter knows {s} CPS1 games (names as in MAME 0.{v}). It contains no game data: only the rules for which file goes where. Source and licence: GPL-3.0.',
+      foot: 'This converter knows {s} CPS1 games (names as in MAME 0.{v}). It contains no game data, only the rules for which file goes where. Source and licence: GPL-3.0.',
       linkReadme: 'Project page', linkHelp: 'Step-by-step help', linkGames: 'Supported games'
     },
     nl: {
       title: 'CPS1-converter',
-      lead: 'Zet je eigen MAME CPS1-zipbestanden om naar .cps1-gamebestanden voor de CPS1-core op de Icepi Zero 45F. Sleep de zips (of een hele map) hieronder, en kopieer het resultaat daarna naar de SD-kaart.',
-      privacy: 'Privé: alles gebeurt in je browser, op je eigen computer. Je bestanden worden niet geüpload en er verlaat geen gamedata deze pagina.',
+      lead: 'Dit zet je eigen MAME CPS1-zipbestanden om naar .cps1-bestanden voor de CPS1-core op de Icepi Zero 45F. Sleep de zips of een hele map hieronder, en kopieer het resultaat daarna naar de SD-kaart.',
+      privacy: 'Alles gebeurt in je browser, op je eigen computer. Je bestanden worden niet geüpload.',
       drop1: 'Sleep je MAME-zipbestanden of een hele map hierheen',
       drop2: 'Een zip per game, zoals MAME ze heeft (bijvoorbeeld ffight.zip). Clone-sets (zoals sf2ce) hebben hun parent-zip (sf2) nodig in dezelfde sleepactie.',
       pickFiles: 'Kies zipbestanden...', pickFolder: 'Kies een map...',
@@ -39,10 +39,10 @@
       reading: '{n} bestanden lezen...', working: 'Omzetten {i} van {n}: {name}',
       summary: '{ok} van {n} zips omgezet.', summaryNone: 'Er kon geen enkele game worden omgezet.', summaryBad: '{bad} konden niet worden omgezet (zie hieronder).',
       ignoredNote: '{k} andere bestanden zijn genegeerd (geen zipbestanden).',
-      dlNote: 'Zet de .cps1-bestanden op de SD-kaart, bijvoorbeeld in een map /games. Ze bevatten de games: houd ze voor jezelf.',
+      dlNote: 'Zet de .cps1-bestanden op de SD-kaart, bijvoorbeeld in een map /games. Ze bevatten de games, dus houd ze voor jezelf.',
       zipParts: 'Het resultaat is verdeeld over {k} zipbestanden (elk blijft onder 3,5 GB).',
       saved: '{n} bestanden opgeslagen.', saveFail: 'Opslaan lukte niet: {e}',
-      foot: 'Deze converter kent {s} CPS1-games (namen zoals in MAME 0.{v}). Er zit geen gamedata in: alleen de regels welk bestand waar komt. Broncode en licentie: GPL-3.0.',
+      foot: 'Deze converter kent {s} CPS1-games (namen zoals in MAME 0.{v}). Er zit geen gamedata in, alleen de regels welk bestand waar komt. Broncode en licentie: GPL-3.0.',
       linkReadme: 'Projectpagina', linkHelp: 'Stap-voor-stap uitleg', linkGames: 'Ondersteunde games'
     }
   };
