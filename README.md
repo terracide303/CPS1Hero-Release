@@ -21,7 +21,7 @@ Capcom **CP System 1 (CPS1)** arcade games for the **Icepi Zero 45F**: Final Fig
 The game logic is **[Jotego's jtcps1](https://github.com/jotego/jtcores)** core (GPL-3.0), moved to the Lattice ECP5 and the open-source toolchain (yosys + nextpnr). The rest — HDMI, SD card, menu, scanlines — comes from the same MiSTle family as [PCEHero](https://github.com/terracide303/PCEHero-Release), my PC Engine core for the same board.
 
 **This is a beta.** It works on my board; I would like to know how it does on yours. What I have seen and what I have not is listed honestly in [Status](#status) below.
-**The core is out:** download `CPS1Hero_beta6.bit` from the [Releases page](https://github.com/terracide303/CPS1Hero-Release/releases/tag/v0.1.0-beta6). **The FPGA source code is not in this repository yet.** It is GPL-3.0 and I will publish it as soon as I have cleaned it up, in about a week. Until then the source for the binary is available on request: open an issue here and I will send it. The converter for your game files is ready too: see [Convert your games](#convert-your-games).
+**The core is out:** download `CPS1Hero_beta6.bit` from the [Releases page](https://github.com/terracide303/CPS1Hero-Release/releases/tag/v0.1.0-beta6). **The FPGA source code is in its own repository: [terracide303/CPS1Hero](https://github.com/terracide303/CPS1Hero).** It is GPL-3.0. That repository is still private for now; it becomes public after I have reviewed it. Until then the source for the binary is available on request: open an issue here and I will send it. The converter for your game files is ready too: see [Convert your games](#convert-your-games).
 
 ## Convert your games
 
@@ -63,7 +63,7 @@ The full steps are in [INSTALL.md](docs/INSTALL.md). In short:
 2. Convert your zips (above) and copy the `.cps1` files to the SD card, for example into a folder `/games`.
 3. Power on: you see colour bars. Press **Select and Start together** on the pad, choose **Game (.cps1)**, pick a file. The game loads and starts.
 
-**Loading is fast, if the file lies in one piece on the card:** the FPGA reads the SD card itself. A game of 5.6 MB loads in about 2.5 seconds (the picture is there after 4 to 5 seconds); Final Fight about 1 to 2 seconds. Confirmed on my board (beta6). For this, each `.cps1` file must be **contiguous** on the SD card: copy the big files first onto a freshly formatted card (the script `tools/check_contiguous.py` in the core repository checks a card). A file in pieces still loads, but slower. See [FAQ.md](docs/FAQ.md).
+**Loading is fast, if the file lies in one piece on the card:** the FPGA reads the SD card itself. A game of 5.6 MB loads in about 2.5 seconds (the picture is there after 4 to 5 seconds); Final Fight about 1 to 2 seconds. Confirmed on my board (beta6). For this, each `.cps1` file must be **contiguous** on the SD card: copy the big files first onto a freshly formatted card (the script `tools/check_contiguous.py` in the [core repository](https://github.com/terracide303/CPS1Hero) checks a card). A file in pieces still loads, but slower. See [FAQ.md](docs/FAQ.md).
 
 ## Play
 

@@ -2,7 +2,7 @@
 
 You need two things on the board: the **core** (the FPGA bitstream, written once) and your **games** on the SD card.
 
-> **Download:** `CPS1Hero_beta6.bit` is on the [Releases page](https://github.com/terracide303/CPS1Hero-Release/releases/tag/v0.1.0-beta6). Check it with `shasum -a 256 CPS1Hero_beta6.bit`; it must be `9f7c3fb974b9abd0aa14064c3aab30921d8ab2f1e6b958249a3fffd31b545a0b`. The FPGA source follows in about a week (see the [FAQ](FAQ.md)).
+> **Download:** `CPS1Hero_beta6.bit` is on the [Releases page](https://github.com/terracide303/CPS1Hero-Release/releases/tag/v0.1.0-beta6). Check it with `shasum -a 256 CPS1Hero_beta6.bit`; it must be `9f7c3fb974b9abd0aa14064c3aab30921d8ab2f1e6b958249a3fffd31b545a0b`. The FPGA source is in [terracide303/CPS1Hero](https://github.com/terracide303/CPS1Hero), private for now and public after review (see the [FAQ](FAQ.md)).
 
 ## 1. What you need
 

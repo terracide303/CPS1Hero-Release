@@ -2,7 +2,7 @@
 
 ## Release v0.1.0-beta6 (16 December 2026)
 
-First download of the core: `CPS1Hero_beta6.bit` on the [Releases page](https://github.com/terracide303/CPS1Hero-Release/releases/tag/v0.1.0-beta6) (SHA-256 `9f7c3fb974b9abd0aa14064c3aab30921d8ab2f1e6b958249a3fffd31b545a0b`). The FPGA source follows in about a week; until then it is available on request (open an issue).
+First download of the core: `CPS1Hero_beta6.bit` on the [Releases page](https://github.com/terracide303/CPS1Hero-Release/releases/tag/v0.1.0-beta6) (SHA-256 `9f7c3fb974b9abd0aa14064c3aab30921d8ab2f1e6b958249a3fffd31b545a0b`). The FPGA source is in [terracide303/CPS1Hero](https://github.com/terracide303/CPS1Hero), which is private for now and becomes public after review; until then it is available on request (open an issue).
 
 ## Core beta6 (direct-mode loader), status confirmed on my board
 
