@@ -1,6 +1,6 @@
 # Credits
 
-CPS1Hero is built on the work of many people. Thank you all.
+CPS1Hero is built on the work of many people. Thank you all. These are ports: the credit belongs to them. I use Claude (an AI) to do the porting work, see [AI-DISCLOSURE.md](AI-DISCLOSURE.md).
 
 ## The CPS1 core
 
