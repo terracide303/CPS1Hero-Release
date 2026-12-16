@@ -17,7 +17,7 @@ The game logic is **[Jotego's jtcps1](https://github.com/jotego/jtcores)** core 
 
 The core does not play MAME zip files directly. Your own MAME CPS1 zips have to be turned into `.cps1` files first. There are two tools for that, both in this repository, both private to your computer (nothing is uploaded):
 
-- **In the browser:** open the converter page (`docs/convert/index.html`, a web page that runs from a file or from GitHub Pages), drop your zip files or a whole folder on it, and press download. Step by step: [CONVERT.md](docs/CONVERT.md).
+- **In the browser (easiest):** open **[https://terracide303.github.io/CPS1Hero-Release/convert/](https://terracide303.github.io/CPS1Hero-Release/convert/)**, drop your zip files or a whole folder on it, and press download. It all happens in your browser; nothing is uploaded. (The same page is `docs/convert/index.html` in this repository; it also works from a file.) Step by step: [CONVERT.md](docs/CONVERT.md).
 - **On the command line:** one Python file, nothing to install:
 
   ```
@@ -41,7 +41,7 @@ Both read the same game list, say per file what happened (OK / not supported / w
 | File | What it is |
 |---|---|
 | `cps1convert.py` | The converter for the command line (one file, Python 3.8+) |
-| `docs/convert/` | The converter as a web page: runs in your browser, nothing is uploaded |
+| `docs/convert/` | The converter as a web page, online at [https://terracide303.github.io/CPS1Hero-Release/convert/](https://terracide303.github.io/CPS1Hero-Release/convert/): runs in your browser, nothing is uploaded |
 | `data/games.json` | The game list both converters use: which file of a MAME zip goes where. No game data in it |
 | `CPS1Hero_beta6.bit` | The core (FPGA bitstream). It is on the [Releases page](https://github.com/terracide303/CPS1Hero-Release/releases/tag/v0.1.0-beta6), not in the repository. SHA-256 `9f7c3fb974b9abd0aa14064c3aab30921d8ab2f1e6b958249a3fffd31b545a0b` |
 

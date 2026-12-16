@@ -16,7 +16,7 @@ You can use the web page or the command line. They make exactly the same files.
 
 > **[SCREENSHOT PLACEHOLDER 1 — the empty converter page with the big drop zone: `images/convert_1_empty.png`. Not taken yet.]**
 
-1. Open the converter page: `docs/convert/index.html` from this repository (double-click it), or the GitHub Pages address when it is published. Any current browser works (Chrome, Edge, Firefox, Safari).
+1. Open the converter page: **[https://terracide303.github.io/CPS1Hero-Release/convert/](https://terracide303.github.io/CPS1Hero-Release/convert/)** (or `docs/convert/index.html` from this repository: double-click it). Any current browser works (Chrome, Edge, Firefox, Safari).
 2. **Drag your folder** (or your zip files) onto the dashed box. Or press **Choose a folder...** / **Choose zip files...**.
 
    **It is private:** everything happens inside your browser, on your computer. Nothing is uploaded.
